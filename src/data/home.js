@@ -5,6 +5,8 @@ import {
   IconEnablement,
   IconManagedOps,
 } from '../components/icons'
+import { getClient } from './clients'
+import { testimonialsByClient } from './testimonials'
 
 export const practiceAreas = [
   {
@@ -72,19 +74,15 @@ export const engagementSteps = [
 
 export const testimonials = [
   {
-    quote:
-      'Quotes that took our team two days now go out in twenty minutes. PulpLabs understood our pricing rules better than some of our own hires.',
-    name: 'Name Surname',
-    role: 'Director, Power & Pack Solutions',
+    ...testimonialsByClient.pps,
+    role: `${testimonialsByClient.pps.role}, ${getClient('pps').name}`,
     accent: '#F0384B',
     wash: '#FFE1E4',
     shadow: 'rgba(240,56,75,.14)',
   },
   {
-    quote:
-      'Our researchers stopped tagging transcripts and started interpreting them. The coding framework is still ours — the machine just keeps up with it now.',
-    name: 'Name Surname',
-    role: 'Principal, Urban Ethnographers',
+    ...testimonialsByClient.ue,
+    role: `${testimonialsByClient.ue.role}, ${getClient('ue').name}`,
     accent: '#FF5C93',
     avatarInk: '#E0447E',
     wash: '#FFE4EE',

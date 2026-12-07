@@ -64,7 +64,7 @@ trademark would be worse.
 
 `client-pps.webp` (Power & Pack Solutions), `client-ue.webp` (Urban Ethnographers),
 `client-moveforward.webp` (moveForward_) and `client-bluesea.webp` (Blue Sea Powertech) are the
-clients' own marks, supplied by the site owner. Both are shown **unmodified**, on their own
+clients' own marks, supplied by the site owner. The marks are shown **unmodified**, on their own
 background colour, with the plate behind them in CSS set to match — no knocking out, no
 recolouring. A trademark recoloured to fit a palette stops being the trademark, and keying a
 near-white ground out of a small raster leaves fringing on every antialiased edge.
@@ -76,17 +76,4 @@ Power & Pack flame, `rgb(248, 200, 8)` from the Urban Ethnographers ground.
 tall — deliberately smaller than the other. Scaled up it is only a bigger blur. A vector or a
 larger raster would let it sit at the same size as the Urban Ethnographers mark.
 
-**Before launch, two things:**
-
-1. Confirm both clients are happy to be named and quoted publicly. Their quotes are currently
-   attributed to "Name Surname" and need real names, or explicit permission to stay anonymous.
-2. **The moveForward_ and Blue Sea Powertech quotes are DRAFTS.** Those two clients are real and
-   the logos are theirs, but the words are ours. Get each confirmed in writing before launch — a
-   quote attributed to a named company that they did not say is a fabricated reference, and it is
-   worse than an anonymous placeholder precisely because it looks credible.
-3. **Two of the six testimonials are anonymous placeholders** — written copy, not real quotes. They are
-   marked `placeholder: true` in `src/components/void/Voices.jsx` and render without a logo, with
-   only a role and a sector ("Head of IT Operations · Manufacturing · 1,200 staff"). They carry no
-   company name and no person's name deliberately, so none can be mistaken for a real reference.
-   Do not attach an invented company to one: an attributed testimonial that did not happen is a
-   fabricated reference, and it surfaces badly in due diligence.
+The testimonials use the approved quotations and attributions in `src/data/testimonials.js`.

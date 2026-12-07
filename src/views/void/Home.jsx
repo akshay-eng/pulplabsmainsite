@@ -246,11 +246,11 @@ export default function Home({ cases = [] }) {
         </section>
 
         {/* ── Voices ───────────────────────────────────────────────────── */}
-        <section className="sec-sm">
+        <section className="sec-sm" id="testimonials" aria-labelledby="testimonials-heading">
           <div className="shell">
             <header className="sec-h" data-r>
               <p className="mono">What clients say</p>
-              <h2 className="d2">In their words.</h2>
+              <h2 className="d2" id="testimonials-heading">In their words.</h2>
             </header>
             <Voices />
           </div>
