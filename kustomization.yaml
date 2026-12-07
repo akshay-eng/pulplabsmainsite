@@ -9,7 +9,7 @@
     {
       "name": "pulplabs-site",
       "newName": "ghcr.io/akshay-eng/pulplabsmainsite",
-      "digest": "sha256:6ff298d9eff3d134ac2c325a801faa56f4012a23cb209b1134b4c0eea40c019e"
+      "digest": "sha256:5a01ebe232d693adfb807cd6d0f25bf08ceb0c0218231d891bd3bba1fc06b6d6"
     }
   ]
 }
